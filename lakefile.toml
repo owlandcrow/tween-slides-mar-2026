@@ -1,0 +1,10 @@
+name = "tween-slides-mar-26"
+version = "0.1.0"
+defaultTargets = ["tween-slides-mar-26"]
+
+[[lean_lib]]
+name = "TweenSlidesMar26"
+
+[[lean_exe]]
+name = "tween-slides-mar-26"
+root = "Main"
