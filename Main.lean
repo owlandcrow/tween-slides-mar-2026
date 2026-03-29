@@ -1,4 +1,6 @@
-import TweenSlidesMar26
+import TweenPres
 
-def main : IO Unit :=
-  IO.println s!"Hello, {hello}!"
+open VersoSlides
+
+def main (args : List String) : IO UInt32 :=
+  slidesMain (doc := %doc TweenPres) (args := args)

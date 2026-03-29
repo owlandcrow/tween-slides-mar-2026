@@ -1,10 +1,16 @@
 name = "tween-slides-mar-26"
 version = "0.1.0"
-defaultTargets = ["tween-slides-mar-26"]
+defaultTargets = ["build"]
+
+[[require]]
+name = "verso-slides"
+git = "https://github.com/leanprover/verso-slides"
+rev = "main"
 
 [[lean_lib]]
-name = "TweenSlidesMar26"
+name = "TweenPres"
 
 [[lean_exe]]
-name = "tween-slides-mar-26"
+name = "build"
 root = "Main"
+
