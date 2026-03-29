@@ -7,6 +7,11 @@ name = "verso-slides"
 git = "https://github.com/leanprover/verso-slides"
 rev = "main"
 
+[[require]]
+name = "Tween"
+git = "https://github.com/owlandcrow/Tween"
+rev = "main"
+
 [[lean_lib]]
 name = "TweenPres"
 
